@@ -1,0 +1,6 @@
+# Ignore Firebase credentials
+src/main/resources/ai-chat-app.json
+target/classes/ai-chat-app.json
+
+# Ignore build folder
+/target/
